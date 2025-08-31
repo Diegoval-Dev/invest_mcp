@@ -47,7 +47,7 @@ invest_mcp/
 
 ```bash
 # 1. Clona el repositorio
-git clone https://github.com/tu-usuario/invest_mcp.git
+git clone https://github.com/Diegoval-Dev/invest_mcp
 cd invest_mcp
 
 # 2. Crea y activa entorno virtual
