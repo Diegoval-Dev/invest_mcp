@@ -74,6 +74,7 @@ INVEST_MCP_DEBUG=1   # 0 = silencioso, 1 = logs de debug
 Renombra `.env.example` a `.env` y edita con tu API key de CoinGecko.
 
 > 💡 Si no tienes API key, puedes usar el **demo key** de CoinGecko. Las peticiones funcionarán pero con limitaciones.
+> Es recomendable que crees tu cuenta gratuita en [CoinGecko](https://www.coingecko.com/en/api) y obtengas tu propia key.
 
 ---
 
